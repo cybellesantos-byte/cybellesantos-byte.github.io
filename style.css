@@ -661,19 +661,4 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .academico p { font-size: 0.78rem; }
 }
 
-/* atuando agora: duas estrelas ligadas, como na constelação */
-.rota { position: relative; margin-top: 22px; display: grid; gap: 34px; }
-.rota li.ext::after { content: ""; position: absolute; left: 13px; top: 34px; bottom: -36px; border-left: 2px dashed #818cf8; opacity: 0.6; }
-.rota li { --cor: #22d3ee; position: relative; padding-left: 52px; max-width: 760px; }
-.rota li::before {
-  content: "✦"; position: absolute; left: 0; top: -6px; width: 28px; text-align: center;
-  font-size: 1.9rem; line-height: 1.4; color: var(--cor); text-shadow: 0 0 14px var(--cor);
-  animation: rota-pisca 2.8s ease-in-out infinite;
-}
-.rota li.pesq::before { animation-delay: 1.4s; }
-@keyframes rota-pisca { 0%, 100% { opacity: 0.6; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.2); } }
-.rota h3 { font-family: var(--titulo); font-size: 1.55rem; line-height: 1.25; color: var(--cor); }
-.rota p { color: var(--texto); }
-.rota .rota-sub { color: #a5b4fc; font-size: 0.92rem; margin: 2px 0 8px; }
-.rota a { color: var(--cor); font-weight: 600; white-space: nowrap; }
-@media (prefers-reduced-motion: reduce) { .rota li::before { animation: none; } }
+.sobre-texto .lista { grid-template-columns: 1fr; margin-bottom: 18px; }
