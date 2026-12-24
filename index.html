@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261215">
+  <link rel="stylesheet" href="style.css?v=20261223">
 </head>
 <body>
 
@@ -89,7 +89,6 @@
       <a href="#sobre" class="rolar" aria-label="Rolar para baixo"><span></span></a>
     </section>
 
-    <!-- ================= ATUAÇÃO ================= -->
     <!-- ================= SOBRE ================= -->
     <section class="secao container reveal" id="sobre">
       <header class="cab-secao">
@@ -143,7 +142,7 @@
       </div>
 
       <div class="numeros">
-        <div class="numero vidro"><b data-count="3">0</b><span>projetos em destaque</span></div>
+        <div class="numero vidro"><b data-count="4">0</b><span>projetos em destaque</span></div>
         <div class="numero vidro"><b data-count="30" data-sufixo="+">0</b><span>tecnologias e ferramentas</span></div>
         <div class="numero vidro"><b data-count="4" data-sufixo="º">0</b><span>período de graduação</span></div>      </div>
     </section>
@@ -349,6 +348,48 @@
           </div>
         </article>
 
+        <!-- MANDABAA -->
+        <article class="projeto vidro largo sem-mock" data-tilt>
+          <div class="projeto-corpo">
+            <div class="projeto-topo">
+              <span class="status ok">Projeto acadêmico · em equipe</span>
+              <span class="area">Sustentabilidade · Reciclagem</span>
+            </div>
+            <h3>Mandabaa · reciclagem de PET com recompensa</h3>
+            <p>
+              Plataforma que conecta cidadãos a cooperativas de reciclagem e empresas parceiras. O cidadão
+              registra as entregas de PET, acumula pontos e troca por cupons de desconto ou cashback.
+            </p>
+            <p>
+              <strong>Minha parte:</strong> busca de pontos de coleta feita com TDD, testes e QA, e correções
+              de segurança e acesso.
+            </p>
+
+            <div class="projeto-acoes">
+              <span class="nota-privado">Projeto em equipe. Posso mostrar e explicar as decisões numa conversa.</span>
+            </div>
+
+            <details>
+              <summary>Ver detalhes e tecnologias</summary>
+              <ul class="lista lista-estrelas">
+                <li>Busca de pontos de coleta por proximidade ou por bairro, cidade e CEP</li>
+                <li>Pontos acumulados e trocados por cupons ou cashback</li>
+                <li>Portal da empresa: ofertas, validação de cupons e impacto ambiental</li>
+                <li>Login com Spring Security e JWT, com perfis de cidadão e de empresa</li>
+                <li>Mais de 150 testes automatizados</li>
+                <li>Roteiros e checklists de aceitação</li>
+                <li>Empacotado com Docker</li>
+              </ul>
+
+            <div class="stack">
+              <div><small>Backend</small><ul class="chips"><li>Java 21</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li></ul></div>
+              <div><small>Dados</small><ul class="chips"><li>PostgreSQL</li></ul></div>
+              <div><small>Testes e entrega</small><ul class="chips"><li>JUnit</li><li>Mockito</li><li>Docker</li></ul></div>
+            </div>
+            </details>
+          </div>
+        </article>
+
         <!-- VITALLIS -->
         <article class="projeto vidro largo sem-mock" data-tilt>
           <div class="projeto-corpo">
@@ -502,6 +543,6 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js?v=20261215"></script>
+  <script src="script.js?v=20261223"></script>
 </body>
 </html>
