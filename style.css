@@ -685,3 +685,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :root:not([data-tema="claro"]) .dot.uso { background: #22f08a; box-shadow: 0 0 12px #22f08a99; }
 :root:not([data-tema="claro"]) .dot.estudo { background: #ffc21a; box-shadow: 0 0 12px #ffc21a99; }
 @media (prefers-reduced-motion: reduce) { .cadente { display: none; } }
+
+/* ========== NA FACULDADE ========== */
+.atuacao-intro { color: var(--suave); margin: -6px 0 26px; max-width: 620px; }
+.atuacao { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px; }
+.atua { padding: 4px 0 4px 22px; border-left: 3px solid var(--c1); }
+.atua-2 { border-left-color: var(--c3); }
+.atua small { display: block; font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c2); margin-bottom: 8px; }
+.atua h3 { font-family: var(--titulo); font-size: 1.45rem; line-height: 1.25; margin-bottom: 8px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.atua p { color: var(--suave); max-width: 460px; }
+.atua { min-width: 0; }
+.atua h3, .atua p { overflow-wrap: anywhere; }
+@media (max-width: 760px) { .atuacao { grid-template-columns: minmax(0, 1fr); gap: 26px; } .atua h3 { font-size: 1.2rem; } }
