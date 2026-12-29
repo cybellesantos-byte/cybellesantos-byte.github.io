@@ -521,12 +521,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :root { --grad-nome: linear-gradient(120deg, #ffffff, #c4b5fd); }
 [data-tema="claro"] { --grad-nome: var(--grad); }
 
-.fundo { background: linear-gradient(160deg, #030712 0%, #0a1633 55%, #0f1f4d 100%); }
+.fundo { background: linear-gradient(160deg, #04070d 0%, #0a1019 60%, #0d1521 100%); }
 .fundo::before {
   content: ""; position: absolute; inset: 0;
   background:
-    radial-gradient(ellipse at 82% 28%, rgba(124, 58, 237, 0.26), transparent 52%),
-    radial-gradient(ellipse at 8% 88%, rgba(8, 145, 178, 0.22), transparent 52%);
+    radial-gradient(ellipse at 8% 88%, rgba(8, 145, 178, 0.14), transparent 52%);
 }
 :root:not([data-tema="claro"]) .grade { display: none; }
 [data-tema="claro"] .fundo { background: none; }
