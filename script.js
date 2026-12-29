@@ -159,9 +159,15 @@ $("#ano").textContent = new Date().getFullYear();
     ceu.appendChild(e);
   }
   fundo.appendChild(ceu);
-  const cadente = document.createElement("span");
-  cadente.className = "cadente";
-  fundo.appendChild(cadente);
+  // várias estrelas cadentes, cada uma num lugar e num ritmo diferente
+  for (let i = 0; i < 6; i++) {
+    const cadente = document.createElement("span");
+    cadente.className = "cadente";
+    const dur = 7 + Math.random() * 7;
+    cadente.style.cssText = `top:${(Math.random() * 55).toFixed(0)}%;left:${(Math.random() * 85).toFixed(0)}%;` +
+      `animation-duration:${dur.toFixed(1)}s;animation-delay:${(Math.random() * dur).toFixed(1)}s`;
+    fundo.appendChild(cadente);
+  }
 })();
 
 // ========== 13. ESTRELA CADENTE NO MOUSE ==========

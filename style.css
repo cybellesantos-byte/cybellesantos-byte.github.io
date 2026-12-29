@@ -380,8 +380,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .projeto details { margin-top: 18px; border-top: 1px solid var(--vidro-borda); padding-top: 14px; }
 .projeto summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; color: var(--c2); list-style: none; display: flex; align-items: center; gap: 8px; }
 .projeto summary::-webkit-details-marker { display: none; }
-.projeto summary::before { content: "+"; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: var(--vidro); border: 1px solid var(--vidro-borda); transition: transform 0.3s; }
-.projeto details[open] summary::before { content: "−"; }
+.projeto summary::before { content: ""; flex: none; width: 20px; height: 20px; border-radius: 6px; border: 1px solid var(--vidro-borda); background: linear-gradient(var(--c2), var(--c2)) center / 10px 2px no-repeat, linear-gradient(var(--c2), var(--c2)) center / 2px 10px no-repeat, var(--vidro); transition: transform 0.3s; }
+.projeto details[open] summary::before { background: linear-gradient(var(--c2), var(--c2)) center / 10px 2px no-repeat, var(--vidro); }
 
 .lista { margin-top: 12px; display: grid; gap: 8px; font-size: 0.92rem; color: var(--suave); }
 .lista li { padding-left: 22px; position: relative; }
@@ -535,14 +535,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .estrelas i { position: absolute; border-radius: 50%; opacity: 0.25; animation: cintila-estrela 4s ease-in-out infinite; }
 @keyframes cintila-estrela { 0%, 100% { opacity: 0.2; transform: scale(0.7); } 50% { opacity: 1; transform: scale(1.25); } }
 .cadente {
-  position: absolute; top: 9%; left: 52%; width: 100px; height: 2px; opacity: 0;
+  position: absolute; top: 9%; left: 52%; width: 130px; height: 2px; border-radius: 2px; opacity: 0; box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
   background: linear-gradient(90deg, transparent, #fff); transform: rotate(19deg);
   animation: cai-estrela 10s ease-in infinite;
 }
 @keyframes cai-estrela {
   0%, 80% { opacity: 0; transform: rotate(19deg) translateX(0); }
   84% { opacity: 1; }
-  94%, 100% { opacity: 0; transform: rotate(19deg) translateX(300px); }
+  94%, 100% { opacity: 0; transform: rotate(19deg) translateX(420px); }
 }
 
 /* topo */
@@ -684,3 +684,4 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :root:not([data-tema="claro"]) .aba { border-color: color-mix(in srgb, var(--c1) 45%, transparent); color: var(--texto); }
 :root:not([data-tema="claro"]) .dot.uso { background: #22f08a; box-shadow: 0 0 12px #22f08a99; }
 :root:not([data-tema="claro"]) .dot.estudo { background: #ffc21a; box-shadow: 0 0 12px #ffc21a99; }
+@media (prefers-reduced-motion: reduce) { .cadente { display: none; } }
