@@ -661,3 +661,26 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 .sobre-texto .lista { grid-template-columns: 1fr; margin-bottom: 18px; }
+
+/* ========== CORES MAIS VIVAS (tema escuro): cartões neutros, cor em detalhes ========== */
+:root:not([data-tema="claro"]) { --suave: #c9cee3; --mudo: #9ea4bf; }
+:root:not([data-tema="claro"]) .sobre-texto strong { color: #7de9ff; }
+:root:not([data-tema="claro"]) .ficha { border-top: 2px solid var(--c1); }
+:root:not([data-tema="claro"]) .ficha dt { color: var(--c2); }
+:root:not([data-tema="claro"]) .pesquisa { border-top: 2px solid var(--c3); }
+:root:not([data-tema="claro"]) .academico > div { border-top: 2px solid #22d3ee; }
+:root:not([data-tema="claro"]) .academico > div:nth-child(4n+2) { border-top-color: #a78bfa; }
+:root:not([data-tema="claro"]) .academico > div:nth-child(4n+3) { border-top-color: #f472b6; }
+:root:not([data-tema="claro"]) .academico > div:nth-child(4n+4) { border-top-color: #fbbf24; }
+:root:not([data-tema="claro"]) .agora { border-color: color-mix(in srgb, var(--c2) 60%, transparent) !important; }
+:root:not([data-tema="claro"]) .trilha li:not(.agora):not(:last-child) { border-color: #fbbf24aa !important; }
+:root:not([data-tema="claro"]) .trilha li:not(.agora):not(:last-child) .etapa { color: #fbbf24; border-color: #fbbf2466; }
+:root:not([data-tema="claro"]) .contato::before, :root:not([data-tema="claro"]) .contato::after { opacity: 0.42; }
+:root:not([data-tema="claro"]) .contato-botoes .btn-vidro { border-color: color-mix(in srgb, var(--c1) 55%, transparent); }
+:root:not([data-tema="claro"]) .tech { border-left: 3px solid #22f08a99; }
+:root:not([data-tema="claro"]) .tech:has(.dot.estudo) { border-left-color: #ffc21acc; }
+:root:not([data-tema="claro"]) .tech b { color: #ffffff; }
+:root:not([data-tema="claro"]) .tech:hover { border-color: var(--c2); box-shadow: 0 10px 28px -14px color-mix(in srgb, var(--c2) 60%, transparent); }
+:root:not([data-tema="claro"]) .aba { border-color: color-mix(in srgb, var(--c1) 45%, transparent); color: var(--texto); }
+:root:not([data-tema="claro"]) .dot.uso { background: #22f08a; box-shadow: 0 0 12px #22f08a99; }
+:root:not([data-tema="claro"]) .dot.estudo { background: #ffc21a; box-shadow: 0 0 12px #ffc21a99; }
