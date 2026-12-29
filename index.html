@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261231">
+  <link rel="stylesheet" href="style.css?v=20270101">
 </head>
 <body>
 
@@ -268,6 +268,8 @@
               <strong>no ar e em uso no dia a dia</strong>, cuidando da pastelaria e da peixaria.
             </p>
 
+            <p class="como-testei"><strong>Como testei:</strong> 290 testes automáticos rodando contra um PostgreSQL de verdade, e não um banco de mentira. Cobrem as regras do caixa (sangria maior que o dinheiro da gaveta é recusada; sem caixa aberto não há venda), permissões e o cardápio público. Quebrei cada regra importante de propósito para ver o teste falhar, e o site só é publicado se tudo passar.</p>
+
             <div class="projeto-acoes">
               <a class="btn btn-primario" href="https://cybellesantos-byte.github.io/galo-e-cia-demo/" target="_blank" rel="noopener">Testar a demonstração ↗</a>
               <a class="btn btn-vidro" href="https://cybellesantos-byte.github.io/galo-e-cia-demo/cardapio.html" target="_blank" rel="noopener">Ver o cardápio do cliente ↗</a>
@@ -321,6 +323,8 @@
               <strong>decidi continuar e melhorar o projeto</strong>, e hoje ele está no ar.
             </p>
 
+            <p class="como-testei"><strong>Como é testado:</strong> mais de 1.100 testes, com PostgreSQL de verdade, incluindo o isolamento entre usuários (a busca não mostra dados de outra pessoa), a segurança do login e até testes que conferem o próprio pipeline de CI. Rodam no GitHub Actions a cada mudança.</p>
+
             <div class="projeto-acoes">
               <a class="btn btn-primario" href="https://eduplanner-br.onrender.com" target="_blank" rel="noopener">Abrir o sistema ↗</a>
               <a class="btn btn-vidro" href="https://github.com/cybellesantos-byte/eduplanner-br" target="_blank" rel="noopener">Ver o código ↗</a>
@@ -367,6 +371,8 @@
               de segurança e acesso.
             </p>
 
+            <p class="como-testei"><strong>Minha parte em testes:</strong> TDD na busca de pontos de coleta. Escrevi os testes primeiro (36 falhando), depois a implementação mínima até todos passarem, e só então refatorei. Também reproduzi com testes os erros de acesso (um usuário vendo dados de outro) antes de corrigi-los, e escrevi roteiros e checklists de aceite.</p>
+
             <div class="projeto-acoes">
               <span class="nota-privado">Projeto em equipe. Posso mostrar e explicar as decisões numa conversa.</span>
             </div>
@@ -405,6 +411,8 @@
               pagamentos em um só lugar. Cada profissional enxerga apenas os próprios dados, e as regras
               financeiras são tratadas com o cuidado de quem lida com dinheiro de verdade.
             </p>
+
+            <p class="como-testei"><strong>Como testei:</strong> mais de 340 testes, com PostgreSQL de verdade, e testes de concorrência para o dinheiro: dois pagamentos ao mesmo tempo não podem deixar o registro pela metade. Provei cada trava quebrando-a de propósito e vendo o teste falhar.</p>
 
             <div class="projeto-acoes">
               <span class="nota-privado"><strong>Agora:</strong> módulo financeiro, com resumo e histórico de cada paciente. Código em repositório privado.</span>
@@ -545,6 +553,6 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="script.js?v=20261231"></script>
+  <script src="script.js?v=20270101"></script>
 </body>
 </html>
